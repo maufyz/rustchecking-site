@@ -19,6 +19,7 @@
             <a href="contacts.html">Контакты</a>
         </nav>
     </header>
+
     <main>
         <section class="hero">
             <p class="subtitle">БУДЬ В КУРСЕ СОБЫТИЙ</p>
@@ -28,8 +29,21 @@
                 и интересные события сообщества.
             </p>
         </section>
+
+        <section class="features">
+            <h2>Последние новости Rust</h2>
+
+            <div class="feature-list" id="news-list">
+                <div class="feature-card">
+                    <h3>Загрузка новостей...</h3>
+                    <p>Получаем последние публикации Facepunch.</p>
+                </div>
+            </div>
+        </section>
+
         <section class="features">
             <h2>Полезные источники</h2>
+
             <div class="feature-list">
                 <div class="feature-card">
                     <h3>Facepunch</h3>
@@ -37,12 +51,14 @@
                     <a href="https://rust.facepunch.com/news/"
                        target="_blank">Читать новости</a>
                 </div>
+
                 <div class="feature-card">
                     <h3>Steam</h3>
                     <p>Обновления, объявления и обсуждения игры.</p>
                     <a href="https://store.steampowered.com/app/252490/Rust/"
                        target="_blank">Открыть Steam</a>
                 </div>
+
                 <div class="feature-card">
                     <h3>Rust Wiki</h3>
                     <p>Информация об игровых предметах и механиках.</p>
@@ -52,8 +68,70 @@
             </div>
         </section>
     </main>
+
     <footer>
         <p>© 2027 RustChecking. Неофициальный проект сообщества Rust.</p>
     </footer>
+
+    <script>
+        async function loadNews() {
+            const container = document.getElementById("news-list");
+
+            try {
+                const response = await fetch("news.json?t=" + Date.now());
+
+                if (!response.ok) {
+                    throw new Error("Не удалось загрузить новости");
+                }
+
+                const data = await response.json();
+
+                container.replaceChildren();
+
+                if (!data.news || data.news.length === 0) {
+                    container.textContent = "Пока новостей нет.";
+                    return;
+                }
+
+                data.news.forEach(item => {
+                    const card = document.createElement("div");
+                    card.className = "feature-card";
+
+                    const title = document.createElement("h3");
+                    title.textContent = item.title;
+
+                    const date = document.createElement("p");
+                    date.textContent = item.date || "";
+
+                    const description = document.createElement("p");
+
+                    const parser = new DOMParser();
+                    const parsed = parser.parseFromString(
+                        item.description || "",
+                        "text/html"
+                    );
+
+                    description.textContent =
+                        parsed.body.textContent.trim().slice(0, 350);
+
+                    const link = document.createElement("a");
+                    link.href = item.link;
+                    link.target = "_blank";
+                    link.rel = "noopener noreferrer";
+                    link.textContent = "Читать полностью";
+
+                    card.append(title, date, description, link);
+                    container.appendChild(card);
+                });
+
+            } catch (error) {
+                container.textContent =
+                    "Не удалось загрузить новости. Попробуй позже.";
+                console.error(error);
+            }
+        }
+
+        loadNews();
+    </script>
 </body>
 </html>
