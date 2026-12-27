@@ -205,6 +205,32 @@ footer {
     text-align: center;
     padding: 25px;
 }
+.raid-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0 40px;
+    background: rgba(5, 15, 30, 0.9);
+}
+
+.raid-table th,
+.raid-table td {
+    padding: 15px;
+    border: 1px solid #24466f;
+    text-align: center;
+}
+
+.raid-table th {
+    background: #102b50;
+    color: white;
+}
+
+.raid-table td {
+    color: #ddd;
+}
+
+.raid-table tr:hover {
+    background: rgba(57, 118, 181, 0.2);
+}
 
 /* Мобильная версия */
 @media (max-width: 700px) {
