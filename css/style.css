@@ -124,19 +124,13 @@ main {
     max-width: none;
     margin: 0;
     padding: 0;
-
     background:
-        linear-gradient(
-            rgba(0, 0, 0, 0.45),
-            rgba(0, 0, 0, 0.80)
-        ),
+        linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.80)),
         url("../images/rust-background.jpg");
-
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
-
 .features {
     max-width: 1200px;
     margin: 0 auto;
