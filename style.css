@@ -130,7 +130,7 @@ main {
             rgba(0, 0, 0, 0.45),
             rgba(0, 0, 0, 0.80)
         ),
-        url("../images/rust-background.jpg");
+        url("../rust-background.jpg");
 
     background-size: cover;
     background-position: center;
