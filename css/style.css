@@ -209,6 +209,8 @@ footer {
         position: relative;
         flex-direction: column;
         text-align: center;
+        background: transparent;
+        box-shadow: none;
     }
 
     nav {
