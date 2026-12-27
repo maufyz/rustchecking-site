@@ -1,0 +1,125 @@
+{
+    "updated": "2026-12-27T15:39:54.210723+00:00",
+    "news": [
+        {
+            "title": "Roam Alone",
+            "link": "https://rust.facepunch.com/news/merry-rustmas-26/",
+            "description": "<img src=\"https://files.facepunch.com/lewis/2026/December/Roam-Alone-Hero.jpg\"><br/>It's the most wonderful time of the year!  The Christmas event is (s)now live and Rustmas Winter Drop Fest is here!",
+            "date": "Thu, 17 Dec 2026 18:30:00 Z"
+        },
+        {
+            "title": "Skin Deep",
+            "link": "https://rust.facepunch.com/news/skin-deep/",
+            "description": "<img src=\"https://files.facepunch.com/lewis/2026/November/skin-deep-hero.jpg\"><br/>This month's update brings celebrations for Rust's 13th birthday, as well as Tattoos, Improved Rain, a Tech Tree Reshuffle, Rust Premium, Twitch Rivals, and many bug fixes, optimisations, and quality of life improvements!",
+            "date": "Thu, 03 Dec 2026 18:30:00 Z"
+        },
+        {
+            "title": "Printed and Polished",
+            "link": "https://rust.facepunch.com/news/printed_and_polished/",
+            "description": "<img src=\"https://files.facepunch.com/lewis/2026/November/pp_blog_hero.jpg\"><br/>This month's update brings you a Blueprint Rework, the new Uzi 9mm, and our biggest optimisation focused updates yet! As well as many more bug fixes, refreshes, reworks, and lots of quality of life improvements.",
+            "date": "Thu, 05 Nov 2026 18:30:00 Z"
+        },
+        {
+            "title": "Halloween 2026",
+            "link": "https://rust.facepunch.com/news/halloween-2026/",
+            "description": "Darkness falls upon the island as monsters re-awaken from their slumber. The rifts open in random locations, leading to who-knows-where. Enter if you dare, but if you do, you'd better prepare!",
+            "date": "Thu, 22 Oct 2026 18:00:00 Z"
+        },
+        {
+            "title": "Livestock Update",
+            "link": "https://rust.facepunch.com/news/livestock/",
+            "description": "<img src=\"https://files.facepunch.com/lewis/2026/September/livestock_blog.jpg\"><br/>This month's update brings a major refresh to farming with the introduction of new Livestock animals, critters, and swimmers. Plus, fresh food recipes, the new Biofuel Generator, an overhaul to Sandbag Barricades, and new Powergrid Lootrooms to plunder. And all the usual bug fixes, improvements, and QoL changes!",
+            "date": "Thu, 01 Oct 2026 18:45:00 Z"
+        },
+        {
+            "title": "Breach and Clear",
+            "link": "https://rust.facepunch.com/news/breach-and-clear/",
+            "description": "<img src=\"https://files.facepunch.com/lewis/2026/August/Skinkbreach-and-clear_media.jpg\"><br/>This month's update brings you Monument Blockers, Breakable Attack Heli Armour, HQM Nodes, Upkeep Group Scaling, various item buffs, and QoL and balance changes, as well as many performance updates and much more!",
+            "date": "Thu, 03 Sep 2026 18:45:00 Z"
+        },
+        {
+            "title": "Power Trip",
+            "link": "https://rust.facepunch.com/news/power-trip/",
+            "description": "<img src=\"https://files.facepunch.com/lewis/2026/August/pt_hero.jpg\"><br/>This month's update brings you Player Maintained Monuments in the form of a new Satellite Crash, Dome Pumping, restorable Power Plant, plus more. As well as plenty of balances, bug fixes, optimisations, upgrades, and more improvements!",
+            "date": "Thu, 06 Aug 2026 18:59:00 Z"
+        },
+        {
+            "title": "Common Ground",
+            "link": "https://rust.facepunch.com/news/common-ground/",
+            "description": "<img src=\"https://files.facepunch.com/lewis/1b2611b1/Rust%20x%20Common%20Grounds%20Hero.jpg\"><br/>This month's update features a New Monument: The Apartment Complex, Rentable Shops,  a New Clan System & Table, plus QoL changes and much more!",
+            "date": "Thu, 02 Jul 2026 19:00:00 Z"
+        },
+        {
+            "title": "Built Different",
+            "link": "https://rust.facepunch.com/news/built-different/",
+            "description": "<img src=\"https://files.facepunch.com/lewis/1b0211b1/Rust%20x%20Built%20Different%20Hero%20-%20Alternative.jpg\"><br/>This month's update brings Rust's biggest player overhaul in years, featuring new player models and animations, a new armour set, and the M16A2 rifle. It also includes QoL improvements, bug fixes, performance enhancements, and much more!",
+            "date": "Thu, 04 Jun 2026 19:00:00 Z"
+        },
+        {
+            "title": "Upgrade hard, raid harder",
+            "link": "https://rust.facepunch.com/news/upgrade-hard-raid-harder/",
+            "description": "<img src=\"https://files.facepunch.com/lewis/1b0111b1/raid-harder.jpg\"><br/>This month's update brings you Workbench upgrades, the new Mortar, improved Tin Can Alarm, as well as model refreshes and remakes, plus many QoL improvements, bug fixes, and more!",
+            "date": "Thu, 07 May 2026 18:59:00 Z"
+        },
+        {
+            "title": "Spring Clean",
+            "link": "https://rust.facepunch.com/news/spring-clean/",
+            "description": "<img src=\"https://files.facepunch.com/Flavien/spring_clean-blogheader.jpg\"><br/>This month's update brings you TWO new items - the Armoured Ladder Hatch and Water Wheel, additionally loads of QOL improvements, bug fixes, better performance and much more!",
+            "date": "Thu, 02 Apr 2026 18:59:00 Z"
+        },
+        {
+            "title": "Shipshape",
+            "link": "https://rust.facepunch.com/news/shipshape/",
+            "description": "<img src=\"https://files.facepunch.com/lewis/1b0211b1/rust_shipshape_hero.jpg\"><br/>This month's update brings massive improvements to how you live, build, and fight on water and in The Deep Sea. As well as extended daytime, balances, fixes, and quality of life improvements.",
+            "date": "Thu, 05 Mar 2026 18:50:00 Z"
+        },
+        {
+            "title": "lunar new year 2026",
+            "link": "https://rust.facepunch.com/news/lunar-new-year-2026/",
+            "description": "<img src=\"https://files.facepunch.com/lewis/1b2611b1/lny_blog_hero.jpg\"><br/>2026's Lunar New Year celebrations have begun! Celebrate the occasion by honouring the Year of the Horse with the Ornate Horse Mask, Horse Armour, and more. ",
+            "date": "Tue, 17 Feb 2026 18:55:00 Z"
+        },
+        {
+            "title": "Naval Update",
+            "link": "https://rust.facepunch.com/news/naval/",
+            "description": "<img src=\"https://files.facepunch.com/lewis/1b2611b1/naval_update_bg.jpg\"><br/>Ahoy matey! This month, we bring you buildable boats, deep sea, tropical islands, ghost ships, new and improved AI and much, much more! It's a big one.",
+            "date": "Thu, 05 Feb 2026 06:24:00 Z"
+        },
+        {
+            "title": "Community Update 268",
+            "link": "https://rust.facepunch.com/news/community-update-268/",
+            "description": "<img src=\"https://files.facepunch.com/Errn/1b2011b1/7C0775FE-F180-42F9-8AFC-7BC8A276EFDB.png\"><br/>Naval Staging bits, Twitch Drops, a Father Son Duo, Rustmas recaps, sneaky C4, and more!",
+            "date": "Thu, 22 Jan 2026 18:01:00 Z"
+        },
+        {
+            "title": "Surviving 12 Years",
+            "link": "https://rust.facepunch.com/news/surviving-12-years/",
+            "description": "<img src=\"https://files.facepunch.com/lewis/1b1911b1/Rust%20x%20Surviving%2012%20Hero.jpg\"><br/>Servers are now wiped, Santa is packing up and clearing out the bodies, we hope you enjoyed the Holiday Season. In this blog, we recap 2025 and reveal some upcoming changes for 2026.",
+            "date": "Thu, 01 Jan 2026 12:29:00 Z"
+        },
+        {
+            "title": "Silent Night, Violent Night",
+            "link": "https://rust.facepunch.com/news/merry-rustmas-25/",
+            "description": "<img src=\"https://files.facepunch.com/lewis/1b1811b1/seasonsbeating_16x9.jpg\"><br/>It's that wonderful time of the year again - our Christmas event is (s)now live, Rustmas Winter Drop Fest is here!",
+            "date": "Thu, 18 Dec 2025 09:52:00 Z"
+        },
+        {
+            "title": "Getting It Right",
+            "link": "https://rust.facepunch.com/news/getting-it-right/",
+            "description": "<img src=\"https://files.facepunch.com/ashcoook/1b0311b1/dec2025_naval_update_deep_sea_barrier_2_1080.jpg\"><br/>We Bit Off More Than We Could Chew",
+            "date": "Wed, 03 Dec 2025 20:56:00 Z"
+        },
+        {
+            "title": "Pivot Or Die",
+            "link": "https://rust.facepunch.com/news/pivot-or-die/",
+            "description": "<img src=\"https://files.facepunch.com/lewis/1b0311b113/Rust%20x%20Pivot%20or%20Die.jpg\"><br/>This month we bring you further progression changes, performance improvements, mini fridge, box sorting, RPG skin and much more!    ",
+            "date": "Thu, 06 Nov 2025 07:00:00 Z"
+        },
+        {
+            "title": "Rust x Warhammer 40,000 Pack",
+            "link": "https://rust.facepunch.com/news/warhammer40000-pack/",
+            "description": "<img src=\"https://files.facepunch.com/ashcoook/1b1311b1/rust_dlc_warhammer_krieg_02.jpg\"><br/>The infamous Death Korps of Krieg march into Rust, bringing their grim, war-forged resolve to the island...",
+            "date": "Thu, 23 Oct 2025 05:59:00 Z"
+        }
+    ]
+}
