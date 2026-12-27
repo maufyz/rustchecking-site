@@ -10,9 +10,15 @@ html {
 }
 
 body {
-    background:
-        linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.80)),
-        url("../images/rust-background.jpg") center center / cover no-repeat fixed;
+    background-color: #000;
+    background-image:
+        linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.65)),
+        url("../images/rust-background.jpg");
+    background-position: center top;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+
     color: #fff;
     font-family: Arial, sans-serif;
     line-height: 1.6;
@@ -202,22 +208,18 @@ footer {
 
 /* Мобильная версия */
 @media (max-width: 700px) {
-header {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    flex-direction: column;
-    text-align: center;
-
-    background: transparent !important;
-    backdrop-filter: none !important;
-    -webkit-backdrop-filter: none !important;
-
-    border-bottom: 1px solid rgba(220, 30, 30, 0.35);
-    box-shadow: none;
-    z-index: 10;
-}
+    header {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        background: rgba(0, 0, 0, 0.25);
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        z-index: 10;
+    }
     body {
         background-attachment: scroll;
     }
