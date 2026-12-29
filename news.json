@@ -1,25 +1,25 @@
 {
-    "updated": "2026-12-28T18:43:01.198803+00:00",
+    "updated": "2026-12-29T01:14:25.166845+00:00",
     "news": [
         {
-            "title": "Блуждать в одиночестве",
+            "title": "Roam Alone",
             "original_title": "Roam Alone",
             "link": "https://rust.facepunch.com/news/merry-rustmas-26/",
-            "description": "Это самое прекрасное время года!  Рождественское событие уже началось, и фестиваль зимних подарков Rustmas Winter Drop Fest уже здесь!",
+            "description": "It's the most wonderful time of the year!  The Christmas event is (s)now live and Rustmas Winter Drop Fest is here!",
             "date": "Thu, 17 Dec 2026 18:30:00 Z"
         },
         {
-            "title": "Глубоко под кожей",
+            "title": "Skin Deep",
             "original_title": "Skin Deep",
             "link": "https://rust.facepunch.com/news/skin-deep/",
-            "description": "Обновление этого месяца посвящено празднованию 13-летия Rust, а также татуировкам, улучшенному дождю, перестановке в дереве технологий, Rust Premium, Twitch Rivals и множеству исправлений ошибок, оптимизаций и улучшений удобства игры!",
+            "description": "This month's update brings celebrations for Rust's 13th birthday, as well as Tattoos, Improved Rain, a Tech Tree Reshuffle, Rust Premium, Twitch Rivals, and many bug fixes, optimisations, and quality of life improvements!",
             "date": "Thu, 03 Dec 2026 18:30:00 Z"
         },
         {
-            "title": "Печать и полировка",
+            "title": "Printed and Polished",
             "original_title": "Printed and Polished",
             "link": "https://rust.facepunch.com/news/printed_and_polished/",
-            "description": "В этом месяце вас ждут переработка чертежей, новый пистолет-пулемет Uzi 9 мм и наши самые масштабные обновления, направленные на оптимизацию! А также множество других исправлений ошибок, обновлений, доработок и улучшений, повышающих удобство игры.",
+            "description": "This month's update brings you a Blueprint Rework, the new Uzi 9mm, and our biggest optimisation focused updates yet! As well as many more bug fixes, refreshes, reworks, and lots of quality of life improvements.",
             "date": "Thu, 05 Nov 2026 18:30:00 Z"
         }
     ]
